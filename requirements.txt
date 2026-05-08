@@ -1,0 +1,6 @@
+pytest
+pandas
+pytest-cov
+requests
+python-dotenv
+groq
